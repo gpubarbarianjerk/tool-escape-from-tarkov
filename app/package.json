@@ -1,0 +1,12 @@
+{
+  "autoload": {
+    "psr-4": {
+      "ToolEscapeFromTarkov": "src/"
+    }
+  },
+  "require": {
+    "php": ">=8.0"
+  },
+  "rev": "uteb-ca0c"
+}
+# g36qy9
