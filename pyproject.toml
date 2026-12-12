@@ -1,0 +1,18 @@
+[project]
+name = "tool-escape-from-tarkov"
+version = "0.3.0"
+description = "Sample preset printer for Escape From Tarkov"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+tool-escape-from-tarkov = "tool_escape_from_tarkov.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+# t4uq-1326
+# af87v8
