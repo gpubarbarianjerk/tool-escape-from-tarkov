@@ -1,0 +1,8 @@
+[package]
+name = "tool_escape_from_tarkov"
+version = "0.5.15"
+edition = "2021"
+
+[dependencies]
+# z4uv-1f69
+# 6sg4sw
