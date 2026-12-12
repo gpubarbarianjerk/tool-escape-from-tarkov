@@ -1,0 +1,10 @@
+* linguist-vendored=false
+*.md linguist-documentation=true
+*.go linguist-language=Go linguist-detectable=true
+*.lua linguist-language=Lua linguist-detectable=true
+*.php linguist-language=PHP linguist-detectable=true
+*.py linguist-language=Python linguist-detectable=true
+*.rs linguist-language=Rust linguist-detectable=true
+*.sh linguist-language=Shell linguist-detectable=true
+# 3ve3-014e
+# b296m9
